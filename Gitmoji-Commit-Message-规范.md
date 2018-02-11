@@ -1,5 +1,9 @@
 # Gitmoji Commit Message 规范
 
+```
+修订日期：18.02.11
+```
+
 ## 概述
 
 在项目开始便使用 gitmoji，不仅觉得看起来很呆萌，更重要的是 Emoji 包含的丰富的语义和情绪，使得提交记录非常好理解，阅读体验非常棒，如下图。
@@ -38,7 +42,7 @@ Footer
 4. 标题行结尾不能使用标点符号（如句号等）。
 
 
-1. Header 必须包含**至少一个** type，type 从 [Emoji参考列表](#suggested-emojis) 中选择。
+1. Header 必须包含**至少一个** type，type 从 [Emoji参考列表](/Type-Emoji-参考列表) 中选择。
 
 2. 如 Commit 解决 Issue 在 Header 最后请以 (#ID)  结尾。同时在Body 中关闭 Issue 。（详情参考：[Closing issues using keywords](https://help.github.com/articles/closing-issues-using-keywords/)）
 
