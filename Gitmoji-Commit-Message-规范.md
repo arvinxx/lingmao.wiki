@@ -23,7 +23,7 @@ Emoji 在浏览/查看 git 日志时易于理解。因此在项目协作中也�
 每次提交，Commit message 都包括三个部分： Header ， Body  和  Footer。
 
 ```
-type(scope) Subject
+type(scope) Subject(#ID)
 BLANK LINE
 Message Body
 BLANK LINE
@@ -40,8 +40,7 @@ Footer
 
 1. Header 必须包含**至少一个** type，type 从 [Emoji参考列表](#suggested-emojis) 中选择。
 
-2. 包含 Tracking Message Body **SHOULD** End with *at-least* One Issue Tracking ID Reference([GitHub Issues](https://github.com/features#issues)/[GitLab Issues](https://docs.gitlab.com/ee/user/project/issues/)/[Phabricator Tasks](http://phacility.com/phabricator/maniphest/)), Ex. `Issue #27`, `Ref T27` or `Ref T27, T56`or `Fixes T8`.
-   It’s also [recommanded](https://slashsbin.com/issues/19) to use *Full URL to Issues*, instead of just Issue ID Number; Doing so will ease browsing issues from terminal.
+2. 如 Commit 解决 Issue 在 Header 最后请以 (#ID)  结尾。同时在Body 中关闭 Issue 。（详情参考：[Closing issues using keywords](https://help.github.com/articles/closing-issues-using-keywords/)）
 
 3. Header 与 Body 每一行必须控制在 72 个字符以内。
 
@@ -67,8 +66,6 @@ Footer
 
 
 
-
-
 ### 详细说明
 
 
@@ -91,7 +88,7 @@ Footer # 尾部：如果需要的化可以添加一个链接到 issue 地址或�
 
 #### Header
 
-Header部分只有一行，包括三个字段：`type`（必填）、`scope`（可选）和 `subject`（必填）。
+Header部分只有一行，包括四个字段：`type`（必填）、`scope`（可选）和 `subject`（必填）、id。
 
 ##### **type**
 
@@ -101,7 +98,7 @@ Header部分只有一行，包括三个字段：`type`（必填）、`scope`（�
 
 `scope` 用于说明 commit 影响的范围，比如数据层、控制层、视图层等等，视项目不同而不同。
 
-##### **Subject**
+##### **subject**
 
 `subject`是 commit 目的的简短描述，不超过 72 个字符。
 
@@ -109,78 +106,47 @@ Header部分只有一行，包括三个字段：`type`（必填）、`scope`（�
 > - 第一个字母大写
 > - 结尾不加句号（`.`）
 
+##### ID
 
+`id` 是 commit 相关联的 issue 编号。每一次 commit 都可以选择性的与某个 issue 关联。
 
-#### type emojis 参考列表
+比如在 message 中添加 \#n，就可以与第 n 个 issue 进行关联。
 
-由于 commit message 使用英文撰写，在此使用英文描述，便于直接参考
+```
+:emoji:(scope) Subject(#1)
+```
 
-| Emoji | Raw Emoji Code                | Description                              |
-| ----- | ----------------------------- | ---------------------------------------- |
-| 🎨    | `:art:`                       | when improving the **format**/structure of the code |
-| 📰    | `:newspaper:`                 | when creating a **new file**             |
-| 📝    | `:pencil:`                    | when **performing minor changes/fixing** the code or language |
-| 📝    | `:memo:`                      | when documenting source code.            |
-| ⚡️    | `:zap:`                       | when improving **performance**           |
-| 📚    | `:books:`                     | when writing **docs**                    |
-| 🐛    | `:bug:`                       | when fixing a **bug**, with [`@FIXME`](https://github.com/slashsBin/styleguide-todo-grammar#bug-report) Comment Tag |
-| 🚑    | `:ambulance:`                 | Critical hotfix.                         |
-| 🐧    | `:penguin:`                   | when fixing something on **Linux**       |
-| 🍎    | `:apple:`                     | when fixing something on **Mac OS**      |
-| 🏁    | `:checkered_flag:`            | when fixing something on **Windows**     |
-| 🤖    | `:robot:`                     | Fixing something on Android.             |
-| 🍏    | `:green_ale:`                 | Fixing something on iOS.                 |
-| 🔥    | `:fire:`                      | when **removing code** or files, *maybe* with `@CHANGED` Comment Tag |
-| 🚜    | `:tractor:`                   | when **change file structure**. Usually together with 🎨 |
-| ♻️    | `:recycle:`                   | when **refactoring** code                |
-| ✅     | `:white_check_mark:`          | when adding **tests**                    |
-| 🔬    | `:microscope:`                | when adding **code coverage**            |
-| 💚    | `:green_heart:`               | when fixing the **CI** build             |
-| 🔒    | `:lock:`                      | when dealing with **security**           |
-| ⬆️    | `:arrow_up:`                  | when upgrading **dependencies**          |
-| ⬇️    | `:arrow_down:`                | when downgrading **dependencies**        |
-| ⏩     | `:fast_forward:`              | when **forward-porting features** from an older version/branch |
-| ⏪     | `:rewind:`                    | when **backporting features** from a newer version/branch or **Reverting** changes. |
-| 🚨    | `:rotating_light:`            | when removing **linter**/strict/deprecation warnings |
-| 💄    | `:lipstick:`                  | when improving **UI**/Cosmetic           |
-| ♿️    | `:wheelchair:`                | when improving **accessibility**         |
-| 🌐    | `:globe_with_meridians:`      | when dealing with **globalization**/internationalization/i18n/g11n |
-| 🚧    | `:construction:`              | **WIP**(Work In Progress) Commits, *maybe* with `@REVIEW` Comment Tag |
-| 💎    | `:gem:`                       | New **Release**                          |
-| 🔖    | `:bookmark:`                  | Version **Tags**                         |
-| 🎉    | `:tada:`                      | **Initial** Commit                       |
-| 🔊    | `:loud_sound:`                | when Adding **Logs**                     |
-| 🔇    | `:mute:`                      | when Reducing **Logs**                   |
-| ✨     | `:sparkles:`                  | when introducing **New** Features        |
-| 💬    | `:seech_balloon:`             | When updating text and literals.         |
-| 💡    | `:bulb:`                      | New **Idea**, with `@IDEA` Comment Tag   |
-| ❄️    | `:snowflake:`                 | changing **Configuration**, Usually together with 🐧 or 🎀 or 🚀 |
-| 👷    | `:construction_worker:`       | Adding CI build system.                  |
-| 📈    | `:chart_with_uwards_trend:`   | Adding analytics or tracking code.       |
-| 🎀    | `:ribbon:`                    | Customer requested application **Customization**, with `@HACK` Comment Tag |
-| 🚀    | `:rocket:`                    | Anything related to Deployments/**DevOps** |
-| ➖     | `:heavy_minus_sign:`          | Removing a dependency.                   |
-| ➕     | `:heavy_lus_sign:`            | Adding a dependency.                     |
-| 🔧    | `:wrench:`                    | Changing configuration files.            |
-| 💩    | `:hankey:`                    | Writing **bad code** that needs to be improved. |
-| 🍃    | `:leaves:`                    | **MongoDB** Database specific (Migrations, Scripts, Extensions, ...) |
-| 🏦    | `:bank:`                      | **Generic Database** specific (Migrations, Scripts, Extensions, ...) |
-| 🐳    | `:whale:`                     | **Docker** Configuration                 |
-| 🔀    | `:twisted_rightwards_arrows:` | Merging branches.                        |
-| 📌    | `:pushpin:`                   | Pinning dependencies to specific versions. |
-| 👥    | `:busts_in_silhouette:`       | Adding contributor(s).                   |
-| 🚸    | `:children_crossing:`         | Improving user experience / usability.   |
-| 🏗    | `:building_construction:`     | Making architectural changes.            |
-| 📱    | `:iphone:`                    | Working on responsive design.            |
-| 🤡    | `:clown_face:`                | Mocking things.                          |
-| 👌    | `:ok_hand:`                   | When updating code due to code review changes. |
-| 💥    | `:boom:`                      | Introducing breaking changes.            |
-| 🍱    | `:bento:`                     | Adding or updating assets.               |
-| ✏️    | `:pencil2:`                   | Fixing typos.                            |
-| 📦    | `:package:`                   | When updating compiled files or packages. |
-| 👽    | `:alien:`                     | Updating code due to external API changes. |
-| 🚚    | `:truck:`                     | Moving or renaming files.                |
-| 📄    | `:age_facing_u:`              | Adding or updating license.              |
-| 👥    | `:busts_in_silhouette:`       | When adding **contributor**(s).          |
-| 🗃    | `:card_file_box:`             | Performing database related changes.     |
+这个提交会作为一个 comment ，出现在编号为1的 issue 记录中。
 
+如果添加：
+
+> - close \#n
+> - closes \#n
+> - closed \#n
+> - fix \#n
+> - fixes \#n
+> - fixed \#n
+> - resolve \#n
+> - resolves \#n
+> - resolved \#n
+
+比如 
+
+```
+:bug:(scope) Fix bug(#4)
+```
+
+ 则可以自动关闭第 4 个 issue 。
+
+### 支持工具
+
+为严格规范 Gitmoji Commit Message，本项目使用 [commitlint](https://github.com/marionebl/commitlint) 作为检查工具。请遵循以下规则，否则 commit 将无法提交：
+
+* type 不能为空，且必须为 Type emoji 参考列表中所列emoji之一
+* type 必须小写
+* Header 与 Body 之间，Body 与 Footer 之间必须空一行
+* Header 最大长度 72 个字符
+* scope 永远小写
+* 标题（Subject）必须以大写字母开头
+* 标题不允许为空
+* 标题不允许使用句号（`.`）
