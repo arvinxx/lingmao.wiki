@@ -41,14 +41,14 @@
 | 🔊    | `:loud_sound:`                | when Adding **Logs**                     |
 | 🔇    | `:mute:`                      | when Reducing **Logs**                   |
 | ✨     | `:sparkles:`                  | when introducing **New** Features        |
-| 💬    | `:seech_balloon:`             | When updating text and literals.         |
+| 💬    | `:speech_balloon:`             | When updating text and literals.         |
 | 💡    | `:bulb:`                      | New **Idea**, with `@IDEA` Comment Tag   |
 | 👷    | `:construction_worker:`       | Adding CI build system.                  |
-| 📈    | `:chart_with_uwards_trend:`   | Adding analytics or tracking code.       |
+| 📈    | `:chart_with_upwards_trend:`   | Adding analytics or tracking code.       |
 | 🎀    | `:ribbon:`                    | Customer requested application **Customization**, with `@HACK` Comment Tag |
 | 🚀    | `:rocket:`                    | Anything related to Deployments/**DevOps** |
 | ➖     | `:heavy_minus_sign:`          | Removing a dependency.                   |
-| ➕     | `:heavy_lus_sign:`            | Adding a dependency.                     |
+| ➕     | `:heavy_plus_sign:`            | Adding a dependency.                     |
 | 🔧    | `:wrench:`                    | Changing configuration files.            |
 | 💩    | `:hankey:`                    | Writing **bad code** that needs to be improved. |
 | 🍃    | `:leaves:`                    | **MongoDB** Database specific (Migrations, Scripts, Extensions, ...) |
@@ -68,7 +68,7 @@
 | 📦    | `:package:`                   | When updating compiled files or packages. |
 | 👽    | `:alien:`                     | Updating code due to external API changes. |
 | 🚚    | `:truck:`                     | Moving or renaming files.                |
-| 📄    | `:age_facing_u:`              | Adding or updating license.              |
+| 📄    | `:age_facing_up:`              | Adding or updating license.              |
 | 👥    | `:busts_in_silhouette:`       | When adding **contributor**(s).          |
 | 🗃    | `:card_file_box:`             | Performing database related changes.     |
 
