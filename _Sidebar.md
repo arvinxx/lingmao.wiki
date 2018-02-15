@@ -1,6 +1,6 @@
-## 项目指南
+### 项目指南
 * [项目结构](https://github.com/arvinxx/LEGION/wiki/Project-Structure)
-## 工作规范
+### 工作规范
 * [GitHub 协作流程](https://github.com/arvinxx/LEGION/wiki/Github-Workflow)
 * [Commit Message 规范](https://github.com/arvinxx/LEGION/wiki/Gitmoji-Commit-Message-Guide)
 * [中文文案排版规范](https://github.com/arvinxx/LEGION/wiki/Content-Writting-Guide)
