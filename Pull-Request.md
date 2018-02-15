@@ -12,7 +12,7 @@ Pull Request 是开发者使用 GitHub 进行协作的利器。这个功能为�
 
 ### 剖析一个 Pull Request
 
-当你提交一个 Pull Request 的时候，你做的事情是 *请求（request）* 另一个开发者（比如项目维护者）来 *拉取（pull）* 你仓库中的一个分支到他们的仓库。也就是说你需要提供 4 个信息来完成一个 Pull Request：源仓库、源分支、目标仓库、目标分支。
+当你提交一个 Pull Request 的时候，你做的事情是 **请求（request）** 另一个开发者（比如项目维护者）来 **拉取（pull）** 你仓库中的一个分支到他们的仓库。也就是说你需要提供 4 个信息来完成一个 Pull Request：源仓库、源分支、目标仓库、目标分支。
 
 ![Git Workflows: Pull Requests](https://www.atlassian.com/git/images/tutorials/collaborating/making-a-pull-request/03.svg)
 
@@ -20,7 +20,7 @@ GitHub 会机智地帮你将一些值设为默认值。但是，取决于你的�
 
 ## Pull Request是如何工作的
 
-Pull Request 可以和 feature 分支工作流、GitFlow 工作流或者 Fork 工作流一起使用。但 Pull Request 需要两个不同的分支或是两个不同的仓库，因此它们不能和中心化的工作流一起使用。在不同的工作流中使用 Pull Request 有些不同，但大致的流程如下：
+Pull Request 可以和 GitFlow 工作流一起使用。但 Pull Request 需要两个不同的分支或是两个不同的仓库，因此它们不能和中心化的工作流一起使用。在不同的工作流中使用 Pull Request 有些不同，但大致的流程如下：
 
 1. 开发者在他们的本地仓库中为某个功能创建一个专门的分支。
 2. 开发者将分支推送到公共的 GitHub 仓库。
@@ -28,19 +28,17 @@ Pull Request 可以和 feature 分支工作流、GitFlow 工作流或者 Fork �
 4. 其余的团队成员审查代码，讨论并且做出修改。
 5. 项目维护者将这个功能并入官方的仓库，然后关闭这个 Pull Request。
 
-下面的章节讨论 Pull Request 在不同的协作工作流中有哪些不同。
 
 ### GitFlow 工作流中的 Pull Request
-
-GitFlow 工作流和 Feature 分支工作流类似，但定义了围绕项目发布的一个严格的分支模型。在 GitFlow 工作流之上添加 Pull Request 使得开发者方便地讨论发布分支或是所在的维护分支。
+下面讨论 Pull Request 在GitFlow 的协作工作流。GitFlow 工作流定义了围绕项目发布的一个严格的分支模型。在 GitFlow 工作流之上添加 Pull Request 使得开发者方便地讨论发布分支或是所在的维护分支。
 
 ![Pull Requests: Gitflow Workflow](https://wac-cdn.atlassian.com/dam/jcr:50c76de3-6c5b-4adf-9a96-a611cc3dbebc/05.svg)
 
 ![Pull Requests: Gitflow Workflow 2](https://www.atlassian.com/git/images/tutorials/collaborating/making-a-pull-request/06.svg)
-
-在 GitFlow 工作流中的 Pull Request 和上一节中的完全一致：开发者只需在功能、发布或是快速修复分支需要审查时发布一个 Pull Request，GitHub 会通知到其余的团队成员。
-
-功能一般都会合并到 `develop` 分支，而发布和快速修复分支会被同时合并到 `develop` 和 `master` 当中。 Pull Request 可以用来妥善管理这些合并。
+开发者在单独的 feature 分支中添加功能。开发者在将代码并入主代码库之前，应该发起一个 Pull Request 来启动这个功能的讨论，而不是直接将它们合并到 `master`。
+在收到 Pull Request 之后，项目维护者将会做出决定。如果这个功能没有问题，一般都会合并到 `develop` 分支，，然后关闭 Pull Request 即可。但是，如果提议的更改有一些问题，他们可以在 Pull Request 下发布反馈。后续提交将会显示在相关评论的下方。
+你也可以发布一个未完成功能的 Pull Request。例如，如果开发者在实现一个特殊的需求时遇到了问题，同样可以发布一个包含工作进展的 Pull Request。其他开发者可以在这个 Pull Request 后面提供建议，甚至自己发布后续的提交来解决这个问题。
+发布和快速修复分支会被同时合并到 `develop` 和 `master` 当中。 Pull Request 可以用来妥善管理这些合并。
 
 > 如果你希望实践一下，可以按照上面的流程向这个项目发起一个 Pull Request，修改任何你发现的错误 :smile:
 
