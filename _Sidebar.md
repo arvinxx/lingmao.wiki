@@ -5,7 +5,10 @@
 * [Commit Message 规范](https://github.com/arvinxx/LEGION/wiki/Gitmoji-Commit-Message-Guide)
 * [中文文案排版规范](https://github.com/arvinxx/LEGION/wiki/Content-Writting-Guide)
 
-## Reference
-* [Type Emojis 参考列表](https://github.com/arvinxx/LEGION/wiki/Type-Emoji-reference-sheet)
+### Git使用指南
+* [Git 工作流介绍](https://github.com/arvinxx/LEGION/wiki/Git-Workflow)
 * [Pull Request 的使用说明](https://github.com/arvinxx/LEGION/wiki/Pull-Request)
 * [代码合并：Merge、Rebase 使用指南](https://github.com/arvinxx/LEGION/wiki/Merge-Vs-Rebase)
+
+## Reference
+* [Type Emojis 参考列表](https://github.com/arvinxx/LEGION/wiki/Type-Emoji-reference-sheet)
