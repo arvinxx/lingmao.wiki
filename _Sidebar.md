@@ -6,6 +6,6 @@
 * [中文文案排版规范](https://github.com/arvinxx/LEGION/wiki/Content-Writting-Guide)
 
 ## Reference
-* [type emojis 参考列表](https://github.com/arvinxx/LEGION/wiki/Type-Emoji-reference-sheet)
-* [代码合并：Merge、Rebase 使用指南](https://github.com/arvinxx/LEGION/wiki/Merge-Vs-Rebase)
+* [Type Emojis 参考列表](https://github.com/arvinxx/LEGION/wiki/Type-Emoji-reference-sheet)
 * [Pull Request 的使用说明](https://github.com/arvinxx/LEGION/wiki/Pull-Request)
+* [代码合并：Merge、Rebase 使用指南](https://github.com/arvinxx/LEGION/wiki/Merge-Vs-Rebase)
