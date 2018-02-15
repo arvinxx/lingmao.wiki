@@ -8,7 +8,7 @@
 ### Git使用指南
 * [Git 工作流介绍](https://github.com/arvinxx/LEGION/wiki/Git-Workflow)
 * [Pull Request 的使用说明](https://github.com/arvinxx/LEGION/wiki/Pull-Request)
-* [代码合并：Merge、Rebase 使用指南](https://github.com/arvinxx/LEGION/wiki/Merge-Vs-Rebase)
+* [Merge、Rebase 使用指南](https://github.com/arvinxx/LEGION/wiki/Merge-Vs-Rebase)
 
 ## 参考文档
 * [Type Emojis 参考列表](https://github.com/arvinxx/LEGION/wiki/Type-Emoji-reference-sheet)
