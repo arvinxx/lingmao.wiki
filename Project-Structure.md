@@ -11,7 +11,7 @@
 │   ├── e2e                  # 集成测试用例
 │   ├── layouts              # 通用布局
 │   ├── models               # dva model
-│   ├── routes               # 业务页面入口和常用模板
+│   ├── pages               # 业务页面入口和常用模板
 │   ├── services             # 后台接口服务
 │   ├── utils                # 工具库
 │   ├── g2.js                # 可视化图形配置
